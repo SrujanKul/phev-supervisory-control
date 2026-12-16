@@ -33,9 +33,9 @@ frequent starts on short transients. In charge-sustaining operation the power th
 
 With the engine running, the torque split follows the best-efficiency torque $T_{opt}(\omega)$ of the engine:
 
-$$
+```math
 T_{eng} = \min\left(T_{opt},\ T_{drv} + T_{chg}\right), \qquad T_{mot} = T_{drv} - T_{eng} \qquad \text{for } T_{drv} < T_{opt}
-$$
+```
 
 The motor absorbs the surplus as charging torque $T_{chg}$, which is limited to 100 Nm. In charge-sustaining operation it is reduced
 linearly to zero between 20 and 24 % SOC, so the SOC settles in this band. Above $T_{opt}$ the engine supplies the full
