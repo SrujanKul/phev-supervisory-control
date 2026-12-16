@@ -1,0 +1,17 @@
+# Simulink build and cache
+slprj/
+*.slxc
+*.slx.autosave
+*.slx.r20*
+
+# MATLAB editor backups
+*.asv
+
+# full run output, 12 MB, rebuilt by run_hev.m
+hev_results.mat
+
+# course data, not mine to share
+data/Fall2026_Part_3.mat
+data/HW05_data_2026.mat
+
+.DS_Store
