@@ -7,10 +7,7 @@ slprj/
 # MATLAB editor backups
 *.asv
 
-# full run output, 12 MB, rebuilt by run_hev.m
-hev_results.mat
-
-# course data, not mine to share
+# course data
 data/Fall2026_Part_3.mat
 data/HW05_data_2026.mat
 
